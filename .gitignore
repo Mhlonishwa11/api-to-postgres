@@ -7,3 +7,9 @@ __pycache__/
 .venv/
 venv/
 .vscode/
+
+.venv/
+.venv-fx
+logs/
+__pycache__/
+*.py[cod]
